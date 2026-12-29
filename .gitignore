@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded price data and results (re-created by the scripts)
+data/
+data_intraday/
+results/
+results_intraday/
+
+# Trading state, logs and kill switch - personal to your account
+state.json
+orders_log.csv
+intraday_log.csv
+STOP
+
+# Secrets - never commit API keys
+.env
+*.env
